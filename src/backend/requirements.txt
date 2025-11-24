@@ -37,7 +37,7 @@ azure-core==1.35.0
     #   msrest
 azure-core-tracing-opentelemetry==1.0.0b12
     # via azure-monitor-opentelemetry
-azure-identity==1.23.1
+azure-identity==1.25.1
     # via
     #   fastapi-app (pyproject.toml)
     #   azure-monitor-opentelemetry-exporter
